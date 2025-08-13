@@ -1,0 +1,3 @@
+# AI disease biologists in Therapeutic target discovery 
+1. [2025.06 Biorxiv] **OriGene: A Self-Evolving Virtual Disease Biologist Automating Therapeutic Target Discovery** [[paper]](https://www.biorxiv.org/content/10.1101/2025.06.03.657658v1.full) [code](https://github.com/GENTEL-lab/OriGene)
+1. [2025.08 Biorxiv] **BioScientist Agent: Designing LLM-Biomedical Agents with KG-Augmented RL Reasoning Modules for Drug Repurposing and Mechanistic of Action Elucidation** [[paper]](https://www.biorxiv.org/content/10.1101/2025.08.08.669291v1)
